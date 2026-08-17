@@ -192,7 +192,6 @@ This was inspired by my friend <a href="https://github.com/ryanburgess/engineer-
 - [Podcast - ELC: Engineering Leaders](https://sfelc.com/podcasts)
 - [Podcast - Engineering & Leadership](https://podcasts.apple.com/us/podcast/engineering-and-leadership-podcast/id1039520301)
 - [Podcast - Level-Up Engineering](https://codingsans.com/engineering-management-podcast)
-- [Podcast - Plato Decisive Moments](https://www.lohika.com/decisive-moments)
 - [Podcast - Scaling Software Teams](https://software.fireside.fm/)
 - [Podcast - Super Managers](https://fellow.app/supermanagers/)
 - [Ryan Burgess YouTube](https://www.youtube.com/@ryanburgess)
@@ -225,7 +224,7 @@ Most of these offer one or more of these things so they are combined into a sing
 - [Hay Engineering Leaders](https://howareyou.work/resources)
 - [Marcus Blankenship Tech Lead Mentoring Group](https://marcusblankenship.com/tech-lead-mentoring-group)
 - [MentorCruise](https://mentorcruise.com) (I'm on here)
-- [PlatoHQ](https://www.platohq.com) (I'm on here)
+- [Engineering Leaders Community (ELC)](https://www.engineeringleaders.io)
 - [The Mentoring Club](https://www.mentoring-club.com)
 
 ---
